@@ -1,0 +1,11 @@
+tp2/graph/CallGraph.class
+tp2/graph/CallGraphVisitor.class
+tp2/graph/CouplingAnalyzer.class
+tp2/ast/ClassInfoVisitor.class
+tp2/Parser.class
+tp2/graph/Cluster.class
+tp2/spoon/SpoonCouplingAnalyzer.class
+tp2/gui/StatsGUI.class
+tp2/gui/CouplingPanel.class
+tp2/graph/ClusteringAnalyzer.class
+tp2/spoon/SpoonParser.class

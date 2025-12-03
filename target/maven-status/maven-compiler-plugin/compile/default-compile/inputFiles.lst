@@ -1,0 +1,11 @@
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/gui/CouplingPanel.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/ast/ClassInfoVisitor.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/gui/StatsGUI.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/graph/CouplingAnalyzer.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/graph/CallGraphVisitor.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/Parser.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/graph/ClusteringAnalyzer.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/graph/Cluster.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/graph/CallGraph.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/spoon/SpoonParser.java
+/home/wailk/Desktop/TP-Analyse Statistique/TP2/src/main/java/tp2/spoon/SpoonCouplingAnalyzer.java
